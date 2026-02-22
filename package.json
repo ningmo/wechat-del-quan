@@ -1,0 +1,17 @@
+{
+  "name": "mac-ui-automation",
+  "version": "1.0.0",
+  "description": "Mac UI 自动化工具集",
+  "type": "module",
+  "main": "automation.js",
+  "scripts": {
+    "install-libs": "npm install",
+    "test-mouse": "node mouse-test.js",
+    "test-keyboard": "node keyboard-test.js",
+    "test-screen": "node screen-test.js"
+  },
+  "dependencies": {
+    "@nut-tree/nut-js": "^3.1.2",
+    "jimp": "^0.22.10"
+  }
+}
